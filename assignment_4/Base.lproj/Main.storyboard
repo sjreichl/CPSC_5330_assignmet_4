@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_0" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="assignment_4" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="390" height="844"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" alignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="zG1-Fr-QeD">
+                                <rect key="frame" x="0.0" y="47" width="390" height="762"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="DG4-jk-B8k">
+                                        <rect key="frame" x="0.0" y="0.0" width="390" height="127"/>
+                                        <attributedString key="attributedText">
+                                            <fragment content="MoodTracker">
+                                                <attributes>
+                                                    <color key="NSColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                                    <font key="NSFont" size="48" name="ArialMT"/>
+                                                    <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                                </attributes>
+                                            </fragment>
+                                        </attributedString>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="BiY-FF-3St">
+                                        <rect key="frame" x="0.0" y="127" width="390" height="127"/>
+                                        <attributedString key="attributedText">
+                                            <fragment content="label">
+                                                <attributes>
+                                                    <color key="NSColor" name="textColor" catalog="System" colorSpace="catalog"/>
+                                                    <font key="NSFont" size="24" name="ArialMT"/>
+                                                    <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                                </attributes>
+                                            </fragment>
+                                        </attributedString>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <slider opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" value="0.5" minValue="0.0" maxValue="1" translatesAutoresizingMaskIntoConstraints="NO" id="ncR-Kl-fLc">
+                                        <rect key="frame" x="18" y="254" width="354" height="128"/>
+                                        <connections>
+                                            <action selector="slider_changed:" destination="BYZ-38-t0r" eventType="valueChanged" id="YSz-m1-4fb"/>
+                                        </connections>
+                                    </slider>
+                                    <datePicker contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" datePickerMode="dateAndTime" minuteInterval="1" translatesAutoresizingMaskIntoConstraints="NO" id="6ou-rJ-ved">
+                                        <rect key="frame" x="2" y="381" width="387" height="127"/>
+                                    </datePicker>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="yJ8-PD-cdN">
+                                        <rect key="frame" x="45" y="508" width="300" height="127"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="300" id="B5K-CR-Qlu"/>
+                                            <constraint firstAttribute="height" constant="50" id="Dhg-6b-brz"/>
+                                        </constraints>
+                                        <state key="normal" title="Button"/>
+                                        <buttonConfiguration key="configuration" style="filled">
+                                            <attributedString key="attributedTitle">
+                                                <fragment content="Save Mood">
+                                                    <attributes>
+                                                        <color key="NSColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                                        <font key="NSFont" size="48" name="ArialMT"/>
+                                                        <paragraphStyle key="NSParagraphStyle" alignment="natural" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                                    </attributes>
+                                                </fragment>
+                                            </attributedString>
+                                        </buttonConfiguration>
+                                        <connections>
+                                            <action selector="button_pressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="0zE-OL-pRQ"/>
+                                        </connections>
+                                    </button>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="wordWrap" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="0zi-72-9ow">
+                                        <rect key="frame" x="0.0" y="635" width="390" height="127"/>
+                                        <attributedString key="attributedText"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" red="0.66633122327773586" green="0.9052850350522883" blue="0.95376275510204078" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <constraints>
+                                    <constraint firstItem="ncR-Kl-fLc" firstAttribute="leading" secondItem="zG1-Fr-QeD" secondAttribute="leading" constant="20" id="230-Ut-fR1"/>
+                                    <constraint firstItem="BiY-FF-3St" firstAttribute="leading" secondItem="zG1-Fr-QeD" secondAttribute="leading" id="4Sn-Ch-fIG"/>
+                                    <constraint firstItem="DG4-jk-B8k" firstAttribute="leading" secondItem="zG1-Fr-QeD" secondAttribute="leading" id="BlN-ze-DoK"/>
+                                    <constraint firstAttribute="trailing" secondItem="DG4-jk-B8k" secondAttribute="trailing" id="C0E-Ij-wy3"/>
+                                    <constraint firstItem="0zi-72-9ow" firstAttribute="leading" secondItem="zG1-Fr-QeD" secondAttribute="leading" id="lTz-QA-5cN"/>
+                                    <constraint firstAttribute="trailing" secondItem="BiY-FF-3St" secondAttribute="trailing" id="q0M-h1-rvy"/>
+                                    <constraint firstAttribute="trailing" secondItem="ncR-Kl-fLc" secondAttribute="trailing" constant="20" id="sz1-Pf-T5u"/>
+                                    <constraint firstAttribute="trailing" secondItem="0zi-72-9ow" secondAttribute="trailing" id="v0y-u1-SoS"/>
+                                </constraints>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="zG1-Fr-QeD" secondAttribute="bottom" id="9c8-r7-5FK"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="zG1-Fr-QeD" secondAttribute="trailing" id="RLO-UQ-dO7"/>
+                            <constraint firstItem="zG1-Fr-QeD" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="hJk-Kw-e8l"/>
+                            <constraint firstItem="zG1-Fr-QeD" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="r5c-ht-V6E"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="date_picker" destination="6ou-rJ-ved" id="2Fe-Fz-7KV"/>
+                        <outlet property="feeling_label" destination="BiY-FF-3St" id="Joz-SO-XSp"/>
+                        <outlet property="feeling_slider" destination="ncR-Kl-fLc" id="yef-kq-oO2"/>
+                        <outlet property="save_button" destination="yJ8-PD-cdN" id="bQO-jG-O2z"/>
+                        <outlet property="saved_feeling_label" destination="0zi-72-9ow" id="wej-Ay-eFj"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="21" y="4"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
